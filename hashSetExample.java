@@ -12,6 +12,7 @@ public class hashSetExample{
         apiNames.add("Deposit");
 
         System.out.println(apiNames);
+        System.out.println(apiNames.size());
     }
 }
     
